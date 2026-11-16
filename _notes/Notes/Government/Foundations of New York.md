@@ -1,7 +1,7 @@
 ---
 title: "New York"
 added: 2026-10-23
-updated: 2026-11-11
+updated: 2026-11-16
 ---
 ## Foundations of New York
 - [Study Guide](https://claude.ai/artifact/Tv1sqFQkmWdjWsfgVu1dxF)
@@ -17,7 +17,3 @@ I'm obsessed with these rats. They're all over NYC.
 - https://www.creatableinflatables.com/post/giant-inflatable-union-scabby-rat
 - https://www.inflatableimages.com/union-inflatables/
 - https://www.unioninflatables.com/shop
-
-#### Review 
-Walking around NYC, you may notice rats lining the sidewalks. Not the small, fuzzy ones that roam subway tracks , but big, inflatable monsters, posed against an unseen entity. These are [union rats](https://en.wikipedia.org/wiki/Inflatable_rat), and they 
-

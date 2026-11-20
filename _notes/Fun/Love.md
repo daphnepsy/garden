@@ -1,8 +1,10 @@
 ---
 title: "Love"
 added: 2026-10-30
-updated: 2026-10-30
+updated: 2026-11-20
 ---
+I love love!
+
 Random links:
 - https://velvetnoise.substack.com/p/some-parts-of-you-only-emerge-for
 - https://velvetnoise.substack.com/p/how-does-love-stay-alive?utm_source=profile&utm_medium=reader2

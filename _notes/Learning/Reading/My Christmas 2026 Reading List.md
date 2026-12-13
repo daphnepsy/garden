@@ -15,5 +15,5 @@ updated: 2026-12-13
 - 
 
 ## Fun Reads:
-- A Court of Silver Flames
+- A Court of Silver Flames by Sarah J. Maas
 - [if time] communion by bell hooks
